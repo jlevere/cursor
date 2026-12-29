@@ -1183,7 +1183,14 @@
         "url": "https://downloads.cursor.com/production/8e1f540a5e4b70ab51906d5d002d36fe642e5d47/linux/x64/Cursor-3.36.16-x86_64.AppImage",
         "sha256": "1ads26sj36km6a404b03594ki71pi8rsk41d3yz5sinljgzskp24"
       }
+    },
+    {
+      "version": "3.36.17",
+      "x86_64-linux": {
+        "url": "https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/linux/x64/Cursor-3.36.17-x86_64.AppImage",
+        "sha256": "0n4hyglikp0675q1fpwig7s1rcv93al42a3n9nwh38bpmdd64jdy"
+      }
     }
   ],
-  "latest": "3.36.16"
+  "latest": "3.36.17"
 }
